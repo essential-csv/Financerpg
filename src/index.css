@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #09090b;
+    color: #f4f4f5;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  /* Custom Neon Scrollbar for Cyberpunk Terminal feel */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background-color: #09090b;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: #27272a;
+    border-radius: 9999px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: #a855f7;
+  }
+}
+
+/* Theme Classes representing "Vibrant Palette" */
+.neon-border {
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.4);
+  border: 1px solid rgba(168, 85, 247, 0.5);
+}
+
+.neon-text-blue {
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.6);
+}
+
+.hp-gradient {
+  background: linear-gradient(90deg, #ef4444 0%, #f87171 100%);
+}
+
+.xp-gradient {
+  background: linear-gradient(90deg, #38bdf8 0%, #818cf8 100%);
+}
+
+.cyber-card {
+  background: rgba(24, 24, 27, 0.8);
+  border: 1px solid rgba(63, 63, 70, 0.5);
+}
+
+/* Sub-pulse highlights and animations */
+@keyframes cybershake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(0px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  75% { transform: translate(2px, 1px) rotate(-1deg); }
+  90% { transform: translate(-1px, -1px) rotate(1deg); }
+  100% { transform: translate(1px, 1px) rotate(0deg); }
+}
+
+.animate-cybershake {
+  animation: cybershake 0.5s;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "FinanceRPG",
+  "description": "A gamified personal finance tracker with RPG mechanics, pet evolution, anti-spend quest bonuses, and epic boss fights for savings goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
